@@ -1,7 +1,10 @@
+// $MOGS contract address on pump.fun
+export const CA = 'CvtG42Egw4ctB6UEe6SvWmH47inozcBtmmVYAGBGpump';
+
 // Fill these in at launch. Empty links fall back to the "Mint opens soon" toast / a dead link.
 export const LINKS = {
   mint: 'https://launchmynft.io/mint/mogmas', // LaunchMyNFT mint page
-  buy: 'https://pump.fun',   // the $MOGS page on pump.fun
+  buy: `https://pump.fun/coin/${CA}`, // the $MOGS page on pump.fun
   x: 'https://x.com/mogmas_PF',
   telegram: '',              // https://t.me/yourgroup
 };

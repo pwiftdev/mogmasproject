@@ -15,5 +15,5 @@
 .mn-flow span{font:700 clamp(14px,1.4vw,18px) Silkscreen,monospace;text-transform:uppercase;background:var(--gold);border:4px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:10px 16px;white-space:nowrap}
 .mn-flow li:last-child span{background:var(--red);color:var(--cream)}
 .mn-flow i::before{content:"→";font:700 28px/1 Silkscreen,monospace;font-style:normal;color:var(--ink)}
-.mn-cta{margin-top:clamp(30px,4vw,48px)}
+.mn-cta{margin-top:clamp(30px,4vw,48px);display:flex;flex-wrap:wrap;align-items:center;gap:16px 20px}
 @media(max-width:760px){.mn-flow{flex-direction:column;align-items:flex-start}.mn-flow li{flex-direction:column;align-items:flex-start;gap:8px}.mn-flow i{padding-left:18px}.mn-flow i::before{content:"↓"}.mn-grid{grid-template-columns:minmax(0,1fr)}.mn-t,.mn-t:nth-child(n+4){grid-column:auto}.mn-head{flex-direction:column;align-items:flex-start}}

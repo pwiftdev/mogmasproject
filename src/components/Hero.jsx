@@ -6,6 +6,7 @@ import { startFace } from '../lib/faceHero.js';
 import { useCountdown, pad2 } from '../hooks/useCountdown.js';
 import { MintButton, BuyButton } from './Buttons.jsx';
 import MintCounter from './MintCounter.jsx';
+import CopyCA from './CopyCA.jsx';
 
 const UNITS = ['days', 'hrs', 'min', 'sec'];
 
@@ -35,6 +36,7 @@ export default function Hero() {
         <MintCounter />
         <p>9,999 Mogs · $1 each · Solana</p>
         <div className="row"><MintButton>Mint a Mog</MintButton><BuyButton /></div>
+        <CopyCA className="hca" />
       </div>
     </section>
   );

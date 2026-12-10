@@ -1,7 +1,7 @@
 .end{background:var(--ink);padding:clamp(80px,10vw,150px) max(4vw,16px) 40px;text-align:center;position:relative;overflow:hidden}
 .end h2{font-size:clamp(90px,15vw,280px);color:var(--cream)}
 .end h2 span{color:var(--gold)}
-.end .row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:36px 0 70px}
+.end .row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:36px 0 0}
 .end .row .btn{box-shadow:6px 6px 0 var(--red)}
 .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;border-top:3px solid #24242c;padding-top:28px;text-align:left}
 .foot img{width:220px}
@@ -13,3 +13,4 @@
 .end{padding-bottom:130px!important}
 .toast{position:fixed;left:50%;bottom:104px;transform:translate(-50%,220%);visibility:hidden;background:var(--gold);color:var(--ink);border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:14px 18px;font:700 15px Silkscreen,monospace;z-index:60;transition:transform .35s cubic-bezier(.3,1.6,.6,1);max-width:92vw;text-align:center}
 .toast.on{transform:translate(-50%,0);visibility:visible}
+.end .eca{margin:26px 0 70px;box-shadow:6px 6px 0 var(--red)}

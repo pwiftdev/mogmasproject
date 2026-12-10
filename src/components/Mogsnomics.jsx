@@ -1,6 +1,7 @@
 import './Mogsnomics.css';
 import logo from '../assets/logo.png';
 import { BuyButton } from './Buttons.jsx';
+import CopyCA from './CopyCA.jsx';
 
 const TILES = [
   { big: '1B', label: 'Total supply', text: 'Fair launch on pump.fun. Everyone buys on the same curve.' },
@@ -39,7 +40,7 @@ export default function Mogsnomics() {
           </li>
         ))}
       </ol>
-      <div className="mn-cta"><BuyButton /></div>
+      <div className="mn-cta"><BuyButton /><CopyCA /></div>
     </section>
   );
 }
