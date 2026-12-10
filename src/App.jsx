@@ -7,6 +7,7 @@ import Year2026 from './components/Year2026.jsx';
 import Timeline from './components/Timeline.jsx';
 import MogMap from './components/MogMap.jsx';
 import Gift from './components/Gift.jsx';
+import Mogsnomics from './components/Mogsnomics.jsx';
 import End from './components/End.jsx';
 import { MintButton } from './components/Buttons.jsx';
 
@@ -21,6 +22,7 @@ export default function App() {
       <Timeline />
       <MogMap />
       <Gift />
+      <Mogsnomics />
       <End />
       <MintButton className="stick">Mint your Mog now</MintButton>
     </ToastProvider>
