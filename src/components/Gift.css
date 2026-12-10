@@ -1,0 +1,11 @@
+.gf{background:var(--red);padding:clamp(70px,9vw,130px) max(4vw,16px)}
+.gf h2{font-size:clamp(76px,11vw,200px);margin-bottom:clamp(36px,5vw,64px)}
+.blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.blk{background:var(--ink);border:5px solid var(--ink);box-shadow:10px 10px 0 var(--red2);padding:clamp(18px,2.4vw,30px);display:grid;gap:10px;align-content:space-between;min-height:clamp(220px,24vw,340px)}
+.blk b{font:400 clamp(80px,9vw,160px)/.8 "Jersey 10";color:var(--gold);text-transform:uppercase}
+.blk span{font:700 clamp(14px,1.3vw,17px) Silkscreen,monospace;text-transform:uppercase}
+.clock{display:flex;gap:clamp(8px,1.6vw,20px);margin-top:clamp(36px,5vw,60px);flex-wrap:wrap}
+.cl{flex:1;min-width:130px;background:var(--cream);color:var(--ink);border:5px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:12px 16px}
+.cl b{display:block;font:400 clamp(72px,9vw,150px)/.85 "Jersey 10";font-variant-numeric:tabular-nums}
+.cl span{font:700 13px Silkscreen,monospace;text-transform:uppercase}
+@media(max-width:760px){.blocks{grid-template-columns:minmax(0,1fr)}.blk{min-height:0}}

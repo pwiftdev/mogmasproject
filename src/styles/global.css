@@ -1,0 +1,19 @@
+/* VOICE: a streetwear drop page that mogs you on arrival. Few words, huge type, the art does the talking.
+   IDEA: a Christmas poster wall. Every section is one giant statement and one wall of Mogs.
+   PICTURE: one enormous glowing Mog in the hero; a tilted 3D wall of hundreds; a real map of all 9,999.
+   COLOUR and TYPE: Mogmas red #c8102e, ink #0b0b0f, cream #fbe9c8, gold aura #ffc21a; Jersey 10 display, Silkscreen labels, Inter body.
+   LAYOUT: full-bleed bands: hero, wall, 2026, timeline, map, gift, end. */
+:root{color-scheme:dark;--red:#c8102e;--red2:#8e0b20;--ink:#0b0b0f;--cream:#fbe9c8;--gold:#ffc21a;--ice:#a8f0f6;--navy:#0c1030;
+--hs:url(../assets/herosheet.png);--wall:url(../assets/wall.png)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;overflow-x:clip}
+body{margin:0;background:var(--ink);color:var(--cream);font:17px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.dsp{font-family:"Jersey 10",Silkscreen,monospace;font-weight:400;line-height:.84;letter-spacing:.01em;text-transform:uppercase;margin:0;text-wrap:balance}
+.lab{font:700 14px Silkscreen,monospace;text-transform:uppercase}
+.spr{width:var(--s);height:var(--s);background:var(--hs) no-repeat;background-size:calc(var(--s)*3) calc(var(--s)*10);background-position:calc(var(--s)*var(--f,0)*-1) calc(var(--s)*var(--r)*-1);image-rendering:pixelated}
+.wt{width:var(--s);height:var(--s);background:var(--wall) no-repeat;background-size:calc(var(--s)*16) calc(var(--s)*16);background-position:calc(var(--s)*var(--x)*-1) calc(var(--s)*var(--y)*-1);image-rendering:pixelated}
+.btn{font:700 16px Silkscreen,monospace;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border:4px solid var(--ink);color:var(--ink);background:var(--gold);box-shadow:6px 6px 0 var(--ink);cursor:pointer;text-decoration:none;transition:transform .12s,box-shadow .12s;white-space:nowrap}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}.btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--ink)}
+.btn.c{background:var(--cream)}
+:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

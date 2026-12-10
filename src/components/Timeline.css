@@ -1,0 +1,43 @@
+.fd{background:#000;padding:clamp(70px,9vw,130px) max(3vw,12px)}
+.fd h2{font-size:clamp(64px,9.5vw,170px);text-align:center;margin-bottom:clamp(36px,5vw,64px)}
+.fd h2 span{color:var(--red)}
+.xw{--b:#2f3336;--t:#e7e9ea;--m:#71767b;--bl:#1d9bf0;max-width:1265px;margin:0 auto;display:grid;grid-template-columns:260px 600px 350px;justify-content:center;font:15px/1.35 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--t);background:#000;border:1px solid var(--b);border-radius:18px;overflow:hidden;height:min(860px,88vh)}
+.xl{padding:6px 12px;display:flex;flex-direction:column;gap:2px;border-right:1px solid var(--b)}
+.xl .lg{width:52px;height:52px;display:grid;place-items:center;border-radius:50%}
+.xl a{display:flex;align-items:center;gap:18px;padding:12px;border-radius:999px;color:var(--t);text-decoration:none;font-size:20px}
+.xl a:hover{background:#181818}.xl a b{font-weight:800}
+.xl svg{width:26px;height:26px;flex:none}
+.xpost{margin:14px 0;background:var(--t);color:#000;font-weight:800;font-size:17px;border-radius:999px;padding:15px;text-align:center;border:0;cursor:pointer}
+.xme{margin-top:auto;display:flex;align-items:center;gap:10px;padding:12px;border-radius:999px}
+.xme div{line-height:1.2}.xme small{color:var(--m);font-size:15px}
+.av{width:40px;height:40px;border-radius:50%;flex:none;overflow:hidden}.av .wt{--s:48px;margin:-4px 0 0 -2px}
+.xc{border-right:1px solid var(--b);overflow-y:auto;scrollbar-width:none}.xc::-webkit-scrollbar{display:none}
+.xh{position:sticky;top:0;z-index:2;background:rgba(0,0,0,.72);backdrop-filter:blur(12px);display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--b)}
+.xh div{text-align:center;padding:16px 0;color:var(--m);font-weight:500}.xh div.on{color:var(--t);font-weight:800}
+.xh div.on span{position:relative;display:inline-block}.xh div.on span::after{content:"";position:absolute;left:0;right:0;bottom:-16px;height:4px;border-radius:4px;background:var(--bl)}
+.xcomp{display:flex;gap:12px;padding:14px 16px;border-bottom:1px solid var(--b);font-size:20px;color:var(--m);align-items:center}
+.tw{display:flex;gap:12px;padding:12px 16px;border-bottom:1px solid var(--b)}
+.tw:hover{background:#080808}
+.tw .b{flex:1}
+.tw .hd{display:flex;gap:4px;align-items:center;flex-wrap:wrap}.tw .hd b{font-weight:800}.tw .hd span{color:var(--m)}
+.tw .ck{width:18px;height:18px;fill:var(--bl)}
+.tw p{margin:2px 0 0;white-space:pre-line}
+.med{margin-top:12px;border:1px solid var(--b);border-radius:16px;overflow:hidden;display:grid;gap:2px;background:var(--b)}
+.med.g4{grid-template-columns:1fr 1fr}
+.med .wt{--s:100%;width:100%;height:auto;aspect-ratio:1;background-size:1600% 1600%;background-position:calc(var(--x)*100%/15) calc(var(--y)*100%/15)}
+.med.one{aspect-ratio:16/11}.med.one .wt{margin-top:-14%}
+.act{display:flex;justify-content:space-between;max-width:425px;margin-top:12px;color:var(--m);font-size:13px}
+.act span{display:flex;align-items:center;gap:6px}.act svg{width:18.75px;height:18.75px;fill:currentColor}
+.act .lk.on{color:#f91880}
+.xr{padding:12px 20px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.xs{background:#202327;border-radius:999px;padding:12px 18px;color:var(--m)}
+.box{border:1px solid var(--b);border-radius:16px;overflow:hidden}
+.box h3{font-size:20px;font-weight:800;padding:12px 16px;margin:0}
+.tr{padding:12px 16px}.tr small{color:var(--m);font-size:13px;display:block}.tr b{font-weight:700}
+.fl{display:flex;align-items:center;gap:10px;padding:12px 16px}.fl div{flex:1;line-height:1.2}.fl small{color:var(--m)}
+.fl button{background:var(--t);color:#000;border:0;border-radius:999px;font-weight:800;padding:8px 16px;cursor:pointer}
+.fl button.on{background:none;color:var(--t);border:1px solid #536471}
+.fnote{text-align:center;font:13px Silkscreen,monospace;color:#5d6166;margin-top:18px}
+@media(max-width:1280px){.xw{grid-template-columns:88px 600px 350px}.xl a span,.xme div,.xpost span{display:none}.xpost::after{content:"+"}.xl{align-items:center}}
+@media(max-width:1060px){.xw{grid-template-columns:88px minmax(0,600px)}.xr{display:none}}
+@media(max-width:620px){.xw{grid-template-columns:minmax(0,1fr);height:80vh}.xl{display:none}}

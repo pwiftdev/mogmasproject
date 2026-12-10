@@ -1,0 +1,8 @@
+.plat{background:var(--cream);color:var(--ink);border-block:5px solid var(--ink);overflow:hidden;padding:14px 0}
+.plat .tr{display:flex;width:max-content;animation:slide 30s linear infinite}
+.plat:hover .tr{animation-play-state:paused}
+.plat .it{display:flex;align-items:center;gap:16px;padding:0 28px;font:400 clamp(30px,3.4vw,52px)/1 "Jersey 10";text-transform:uppercase;white-space:nowrap}
+.plat .it img{width:clamp(40px,3.8vw,58px);height:auto;aspect-ratio:1;border-radius:22%;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);image-rendering:auto}
+.plat .it b{color:var(--red);font-weight:400}
+.plat .st{color:var(--red);font:400 clamp(26px,3vw,44px)/1 "Jersey 10";align-self:center}
+@media(prefers-reduced-motion:reduce){.plat .tr{animation:none}}

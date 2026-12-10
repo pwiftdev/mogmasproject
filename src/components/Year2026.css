@@ -1,0 +1,13 @@
+.yr{background:var(--cream);color:var(--ink);padding:clamp(70px,10vw,150px) 0 0;overflow:hidden}
+.yr h2{font-size:clamp(76px,12.5vw,230px);padding:0 max(4vw,16px)}
+.yr h2 span{color:var(--red)}
+.tick{margin-top:clamp(36px,5vw,70px);background:var(--red);border-block:5px solid var(--ink);overflow:hidden;padding:10px 0}
+.tick div{display:flex;width:max-content;animation:slide 26s linear infinite}
+.tick span{font:400 clamp(56px,8vw,130px)/1 "Jersey 10";text-transform:uppercase;color:var(--cream);padding:0 .35em;white-space:nowrap}
+.tick span:nth-child(even){color:transparent;-webkit-text-stroke:2px var(--cream)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.crew{display:flex;justify-content:center;align-items:flex-end;gap:clamp(0px,1.5vw,24px);padding:clamp(40px,6vw,80px) 8px 0;--s:clamp(66px,17vw,250px)}
+.crew button{background:none;border:0;padding:0;cursor:pointer}
+.crew .spr{animation:bob 2.6s ease-in-out infinite;animation-delay:var(--dl)}
+.crew button.mog .spr{animation:jump .7s cubic-bezier(.3,1.6,.6,1)}
+.yr .cap{font:700 clamp(15px,1.6vw,20px) Silkscreen,monospace;text-transform:uppercase;text-align:center;background:var(--ink);color:var(--cream);padding:22px 16px;margin:0}
