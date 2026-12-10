@@ -2,7 +2,7 @@
 export const LINKS = {
   mint: 'https://launchmynft.io/mint/mogmas', // LaunchMyNFT mint page
   buy: 'https://pump.fun',   // the $MOGS page on pump.fun
-  x: '',                     // https://x.com/yourhandle
+  x: 'https://x.com/mogmas_PF',
   telegram: '',              // https://t.me/yourgroup
 };
 
